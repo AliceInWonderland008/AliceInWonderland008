@@ -1,35 +1,33 @@
-# Alice Ou · Alice说AI
+# Alice Ou · AI-native founder & builder
 
-**Serial Entrepreneur | SVC Founder | AI-Driven Trader & Builder**
+**Serial Entrepreneur | AI-Native Founder | AI-Driven Trader**
 
-Founder of [Silicon Valley Circle](https://www.svcircle.com/) · Columbia MBA
+I build and experiment at the intersection of AI, products, and markets. I use Grok and other AI tools to research trading ideas, prototype automation, and explore how AI-native businesses can create real value.
 
-[Forbes China 30 Under 30 (2019)](https://www.forbeschina.com/lists/1725) · [Forbes China International Education Influential Figures (2025)](https://2025eduis.forbeschina.com/)
+[Silicon Valley Circle](https://www.svcircle.com/) is one chapter in my entrepreneurial journey: connecting university talent with real Silicon Valley technology and venture capital opportunities.
 
-I use Grok and other AI tools to research trading strategies, test ideas, and build automation. I also explore how AI-native products can solve real problems.
+Columbia MBA · [Forbes China 30 Under 30 (2019)](https://www.forbeschina.com/lists/1725) · [Forbes China International Education Influential Figure (2025)](https://2025eduis.forbeschina.com/)
 
-**How much does it cost to get one AI task right?**
+## What I'm building toward
 
-I build tools to answer that question and write about AI infrastructure, agents and their economics in English and Chinese. As a founder, I want to know where people still spend time after a team automates a workflow.
+- **AI trading research** — test ideas with reproducible data, clear assumptions, and honest benchmarks. Separate a signal from a trade; measure costs, uncertainty, and risk.
+- **AI-native products** — prototype useful workflows with agents and automation, then evaluate whether they genuinely save time or improve outcomes.
+- **AI economics** — understand the cost of completing a useful task, not just the cost per token.
 
-## [Agent Cost Lab](https://github.com/AliceInWonderland008/agent-cost-lab)
+I share experiments here when the code and results are ready. Research examples are educational, not investment advice or live trading signals. Private trading data, positions, and credentials stay private.
 
-Two agents draft replies to the same ten **simulated** support tickets. Both get nine drafts accepted. Would you spend an extra 90 cents to save a reviewer four and a half minutes?
+## Open-source experiments
 
-| Across ten tickets | Lean | Guided |
-| --- | ---: | ---: |
-| Model and tool fees | $0.48 | $1.38 |
-| Human review | 6 min | 1 min 30 sec |
-| **Cost per accepted draft at $60/hour** | **$0.72** | **$0.32** |
+### [Agent Cost Lab](https://github.com/AliceInWonderland008/agent-cost-lab) · Released
 
-The answer changes at **$12 per hour**. Above that rate, the time saved pays for the extra model and tool fees if you can put those minutes to use.
+An experiment measuring the true cost of an accepted AI task, including model fees, retries, and human review. It features a Python CLI, a bilingual interactive calculator, and a reproducible **synthetic** dataset.
 
-[Try the offline calculator](https://github.com/AliceInWonderland008/agent-cost-lab#try-it-offline) · [Run the Python example](https://github.com/AliceInWonderland008/agent-cost-lab#reproduce-the-result) · [Inspect the data](https://github.com/AliceInWonderland008/agent-cost-lab/blob/main/examples/synthetic.csv)
+In a ten-ticket simulated example, both approaches accepted nine drafts; higher model spend reduced reviewer time enough to lower the total cost per accepted draft. See the assumptions and reproduce the result:
 
-## What would you test next?
+[Run the Python example](https://github.com/AliceInWonderland008/agent-cost-lab#reproduce-the-result) · [Try the calculator](https://github.com/AliceInWonderland008/agent-cost-lab#try-it-offline) · [Inspect the data](https://github.com/AliceInWonderland008/agent-cost-lab/blob/main/examples/synthetic.csv)
 
-Where does your team spend the most time checking an agent’s work? I’d love to hear about a specific step, like tracing a citation or correcting an invoice. Please use a fictional example if the details are private.
+## Ideas, conversations & connections
 
-我在「Alice说AI」用小实验算一笔账。把重试和人工复核都算进去，AI 完成一件合格的工作，到底要花多少钱？
+I share perspectives on AI agents, infrastructure, entrepreneurship, and the economics of technology through **Alice说AI**. I was the inaugural guest of [FounderCoHo's Founder Interview Series](https://www.youtube.com/watch?v=Mw-mtRJVfwU).
 
 [LinkedIn](https://www.linkedin.com/in/alice-ou/) · [X](https://x.com/Alice_Ou_) · [小红书](https://xhslink.com/o/FuHWVMzAz5)
