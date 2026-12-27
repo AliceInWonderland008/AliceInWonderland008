@@ -20,4 +20,4 @@ I direct and validate AI-assisted work, not claim to handwrite every line. Perso
 
 Columbia MBA · [Forbes China 30 Under 30 (2019)](https://www.forbeschina.com/lists/1725) · [Forbes China International Education Influential Figure (2025)](https://2025eduis.forbeschina.com/)
 
-[LinkedIn](https://www.linkedin.com/in/alice-ou/) · [X](https://x.com/Alice_Ou_) · [Alice说AI](https://xhslink.com/o/FuHWVMzAz5) · [FounderCoHo inaugural guest](https://www.youtube.com/watch?v=Mw-mtRJVfwU)
+[LinkedIn](https://www.linkedin.com/in/alice-ou/) · [X](https://x.com/Alice_Ou_) · Alice说AI (RedNote) · [FounderCoHo inaugural guest](https://www.youtube.com/watch?v=Mw-mtRJVfwU)
