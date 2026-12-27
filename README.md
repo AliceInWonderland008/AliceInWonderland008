@@ -1,6 +1,12 @@
 # Alice Ou · Alice说AI
 
+**Serial Entrepreneur | SVC Founder | AI-Driven Trader & Builder**
+
 Founder & CEO of [Silicon Valley Circle](https://www.svcircle.com/) · Columbia MBA
+
+[Forbes China 30 Under 30 (2019)](https://www.forbeschina.com/lists/1725) · [Forbes China International Education Influential Figures (2025)](https://2025eduis.forbeschina.com/)
+
+I use Grok and other AI tools to research trading strategies, test ideas, and build automation. I also explore how AI-native products can solve real problems.
 
 **How much does it cost to get one AI task right?**
 
