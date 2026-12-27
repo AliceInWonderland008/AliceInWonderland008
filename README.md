@@ -2,7 +2,7 @@
 
 **Serial Entrepreneur | SVC Founder | AI-Driven Trader & Builder**
 
-Founder & CEO of [Silicon Valley Circle](https://www.svcircle.com/) · Columbia MBA
+Founder of [Silicon Valley Circle](https://www.svcircle.com/) · Columbia MBA
 
 [Forbes China 30 Under 30 (2019)](https://www.forbeschina.com/lists/1725) · [Forbes China International Education Influential Figures (2025)](https://2025eduis.forbeschina.com/)
 
