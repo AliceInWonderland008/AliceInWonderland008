@@ -1,33 +1,31 @@
-# Alice Ou · AI-native founder & builder
+# Alice Ou
 
-**Serial Entrepreneur | AI-Native Founder | AI-Driven Trader**
+**AI-Native Founder · AI-Driven Trader · Agentic Builder**
 
-I build and experiment at the intersection of AI, products, and markets. I use Grok and other AI tools to research trading ideas, prototype automation, and explore how AI-native businesses can create real value.
-
-[Silicon Valley Circle](https://www.svcircle.com/) is one chapter in my entrepreneurial journey: connecting university talent with real Silicon Valley technology and venture capital opportunities.
+I'm a Silicon Valley serial entrepreneur exploring what happens when business judgment meets hands-on AI building. I work with GPT Dot, Grok bots, and other AI agents to prototype products, investigate ideas, and build research and automation workflows. My focus is on framing the right problem, understanding the system, and testing what actually works.
 
 Columbia MBA · [Forbes China 30 Under 30 (2019)](https://www.forbeschina.com/lists/1725) · [Forbes China International Education Influential Figure (2025)](https://2025eduis.forbeschina.com/)
 
-## What I'm building toward
+## Selected work
 
-- **AI trading research** — test ideas with reproducible data, clear assumptions, and honest benchmarks. Separate a signal from a trade; measure costs, uncertainty, and risk.
-- **AI-native products** — prototype useful workflows with agents and automation, then evaluate whether they genuinely save time or improve outcomes.
-- **AI economics** — understand the cost of completing a useful task, not just the cost per token.
+| Project | What it demonstrates |
+| --- | --- |
+| [Silicon Valley Circle (SVC)](https://www.svcircle.com/) | A real business I founded, connecting ambitious university talent with Silicon Valley companies, VC funds and industry mentors. |
+| [AI Trading Research Lab](./labs/ai-trading-research-lab/) | A GPT Dot-assisted, reproducible educational prototype for evaluating trading research ideas with time-ordered validation, explicit transaction costs, drawdown, and five passing tests. Synthetic data only; no live trades. |
+| [Luma Portrait](https://luma-portrait.comfortingdepot32.chatgpt.site) | An AI-assisted interactive product experiment with browser-based portrait customization. |
 
-I share experiments here when the code and results are ready. Research examples are educational, not investment advice or live trading signals. Private trading data, positions, and credentials stay private.
+## Research and building interests
 
-## Open-source experiments
+- AI trading research: experimentation, execution assumptions, and risk.
+- Agentic products and automation: turning an idea into a testable workflow.
+- AI infrastructure and economics: understanding what it costs to produce useful results.
 
-### [Agent Cost Lab](https://github.com/AliceInWonderland008/agent-cost-lab) · Released
+**How I build:** I direct and evaluate work with AI tools rather than claim that every line of code was handwritten. Public demos distinguish finished prototypes from research in progress, and synthetic inputs from real data. My private trading strategies, accounts, and positions are not part of these projects.
 
-An experiment measuring the true cost of an accepted AI task, including model fees, retries, and human review. It features a Python CLI, a bilingual interactive calculator, and a reproducible **synthetic** dataset.
+## Experiment archive
 
-In a ten-ticket simulated example, both approaches accepted nine drafts; higher model spend reduced reviewer time enough to lower the total cost per accepted draft. See the assumptions and reproduce the result:
+[Agent Cost Lab](https://github.com/AliceInWonderland008/agent-cost-lab) — a GPT Dot-built prototype exploring model fees, retries, and human review using a fictional dataset. It is not a trading system.
 
-[Run the Python example](https://github.com/AliceInWonderland008/agent-cost-lab#reproduce-the-result) · [Try the calculator](https://github.com/AliceInWonderland008/agent-cost-lab#try-it-offline) · [Inspect the data](https://github.com/AliceInWonderland008/agent-cost-lab/blob/main/examples/synthetic.csv)
+## Find me
 
-## Ideas, conversations & connections
-
-I share perspectives on AI agents, infrastructure, entrepreneurship, and the economics of technology through **Alice说AI**. I was the inaugural guest of [FounderCoHo's Founder Interview Series](https://www.youtube.com/watch?v=Mw-mtRJVfwU).
-
-[LinkedIn](https://www.linkedin.com/in/alice-ou/) · [X](https://x.com/Alice_Ou_) · [小红书](https://xhslink.com/o/FuHWVMzAz5)
+[FounderCoHo's inaugural founder interview](https://www.youtube.com/watch?v=Mw-mtRJVfwU) · [LinkedIn](https://www.linkedin.com/in/alice-ou/) · [X](https://x.com/Alice_Ou_) · [Alice说AI / 小红书](https://xhslink.com/o/FuHWVMzAz5)
